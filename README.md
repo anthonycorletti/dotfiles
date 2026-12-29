@@ -58,12 +58,12 @@ script/bootstrap
 Dependency ownership is intentionally split by purpose:
 
 - Homebrew manages macOS software, native libraries, applications, and
-  standalone command-line tools.
-- mise manages versioned runtimes and command-line tools, including Node.js,
-  Vim, Neovim, Docker CLI, and Docker Compose.
+  standalone command-line tools that aren't supported by mise yet.
+- mise manages versioned languages, runtimes, command-line tools, and developer
+  tools.
 - uv manages development Python interpreters, environments, dependencies, and
   Python tools.
-- rustup manages the Rust toolchain.
+- rustup manages the Rust toolchain for now.
 
 Homebrew may still install runtime formulas as transitive dependencies. Those
 copies do not replace the development runtimes selected by mise or uv.
