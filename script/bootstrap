@@ -169,14 +169,14 @@ then
     fail "error installing brew bundle"
   fi
 
+  info "running mise install"
+  source "$DOTFILES_ROOT/mise/install.sh"
+  MISE_GLOBAL_CONFIG_FILE="$DOTFILES_ROOT/mise/config.toml" mise install
+  success "mise install complete"
+
   info "running topic installers"
   "$DOTFILES_ROOT/script/install"
   success "topic installers complete"
-
-  info "running mise install"
-  source "$DOTFILES_ROOT/ruby/env.zsh"
-  MISE_GLOBAL_CONFIG_FILE="$DOTFILES_ROOT/mise/config.toml" mise install
-  success "mise install complete"
 fi
 
 echo ''

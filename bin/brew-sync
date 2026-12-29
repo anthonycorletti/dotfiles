@@ -5,6 +5,7 @@ dotfiles_root=${ZSH:-$(CDPATH= cd "$(dirname "$0")/.." && pwd -P)}
 brew bundle dump \
   --file="$dotfiles_root/brew/Brewfile" \
   --force \
+  --no-describe \
   --taps \
   --brews \
   --casks

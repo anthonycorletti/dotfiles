@@ -48,8 +48,8 @@ script/bootstrap
 This will symlink the appropriate files in `.dotfiles` to your home directory.
 Everything is configured and tweaked within `~/.dotfiles`.
 
-The bootstrap installs Homebrew packages first, runs topic installers, and
-then installs the development runtimes declared in `mise/config.toml`:
+The bootstrap installs Homebrew packages and the tools declared in
+`mise/config.toml`, then runs topic installers:
 
 ```sh
 script/bootstrap
@@ -59,8 +59,8 @@ Dependency ownership is intentionally split by purpose:
 
 - Homebrew manages macOS software, native libraries, applications, and
   standalone command-line tools.
-- mise manages versioned development runtimes such as Ruby, Node.js, Go, Bun,
-  Deno, and Zig.
+- mise manages versioned runtimes and command-line tools, including Node.js,
+  Vim, Neovim, Docker CLI, and Docker Compose.
 - uv manages development Python interpreters, environments, dependencies, and
   Python tools.
 - rustup manages the Rust toolchain.

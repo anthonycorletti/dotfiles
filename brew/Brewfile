@@ -1,202 +1,73 @@
-tap "anomalyco/tap"
 tap "datum-cloud/tap", trusted: true
 tap "homebrew/core"
-# Search tool like grep, but optimized for programmers
 brew "ack"
-# C/C++ resolver library and DNS resolver utilities
 brew "adns"
-# Get stuff done with container-native workflows for Kubernetes
 brew "argo"
-# Spell checker with better logic than ispell
 brew "aspell"
-# Automatic configure script builder
 brew "autoconf"
-# Tool for generating GNU Standards-compliant Makefiles
 brew "automake"
-# General-purpose data compression with high compression ratio
-brew "xz"
-# Zstandard is a real-time compression algorithm
-brew "zstd"
-# Integrated shell for working with the AWS CLI
-brew "aws-shell"
-# Official Amazon AWS command-line interface
-brew "awscli"
-# Garbage collector for C and C++
 brew "bdw-gc"
-# Generic-purpose lossless compression algorithm by Google
 brew "brotli"
-# Resource monitor. C++ version and continuation of bashtop and bpytop
 brew "btop"
-# Freely available high-quality data compressor
 brew "bzip2"
-# Asynchronous DNS library
 brew "c-ares"
-# Core application library for C
 brew "glib"
-# Container runtimes on MacOS (and Linux) with minimal setup
-brew "colima"
-# Get a file from an HTTP, HTTPS or FTP server
+brew "xz"
+brew "zstd"
 brew "curl"
-# Image format providing lossless and lossy compression for web images
-brew "webp"
-# Secure runtime for JavaScript and TypeScript
-brew "deno"
-# Pack, ship and run any application as a lightweight container
-brew "docker"
-# Docker CLI plugin for extended build capabilities with BuildKit
 brew "docker-buildx"
-# Isolated development environments using Docker
-brew "docker-compose"
-# Platform keystore credential helper for Docker
 brew "docker-credential-helper"
-# Docker Credential Helper for Amazon ECR
-brew "docker-credential-helper-ecr"
-# Cryptography and SSL/TLS Toolkit
-brew "openssl@3"
-# Text processing system for reStructuredText
 brew "docutils"
-# Like neofetch, but much faster because written mostly in C
 brew "fastfetch"
-# Simple, fast and user-friendly alternative to find
-brew "fd"
-# Play, record, convert, and stream select audio and video codecs
 brew "ffmpeg"
-# Infamous electronic fortune-cookie generator
 brew "fortune"
-# GNU multiple precision arithmetic library
 brew "gmp"
-# GNU compiler collection
 brew "gcc"
-# GitHub command-line tool
-brew "gh"
-# Distributed revision control system
+brew "webp"
 brew "git"
-# GNU Transport Layer Security (TLS) Library
 brew "gnutls"
-# Assuan IPC Library
 brew "libassuan"
-# Passphrase entry dialog utilizing the Assuan protocol
 brew "pinentry"
-# GNU Privacy Guard (OpenPGP)
 brew "gnupg"
-# Like cURL, but for gRPC
-brew "grpcurl"
-# OpenType text shaping engine
 brew "harfbuzz"
-# Improved top (interactive process viewer)
 brew "htop"
-# Lightweight and flexible command-line JSON processor
-brew "jq"
-# Subtitle renderer for the ASS/SSA subtitle format
 brew "libass"
-# Provides library functionality for FIDO U2F & FIDO 2.0, including USB
 brew "libfido2"
-# Light HTTP/1.1 server library
 brew "libmicrohttpd"
-# Postgres C API library
 brew "libpq"
-# Reliable Internet Stream Transport (RIST)
 brew "librist"
-# Framework for layout and rendering of i18n text
 brew "pango"
-# Library to render SVG files using Cairo
 brew "librsvg"
-# Generic library support script
 brew "libtool"
-# Multi-platform support library with a focus on asynchronous I/O
 brew "libuv"
-# C library for reading, creating, and modifying zip archives
 brew "libzip"
-# Next-gen compiler infrastructure
 brew "llvm"
-# Powerful, lightweight programming language
-brew "lua"
-# Language Server for the Lua language
-brew "lua-language-server"
-# Package manager for the Lua programming language
-brew "luarocks"
-# Utility for directing compilation
 brew "make"
-# Open source relational database management system
 brew "mysql-client"
-# Ambitious Vim-fork focused on extensibility and agility
-brew "neovim"
-# Image manipulation
 brew "netpbm"
-# Open-source, cross-platform JavaScript runtime environment
-brew "node"
-# Swiss-army knife of markup format conversion
-brew "pandoc"
-# Pinentry for GPG on Mac
+brew "openssl@3"
 brew "pinentry-mac"
-# Package compiler and linker metadata toolkit
 brew "pkgconf"
-# Utilities for manipulating PostScript documents
 brew "psutils"
-# Interpreted, interactive, object-oriented programming language
-brew "python@3.12"
-# Search tool like grep and The Silver Searcher
-brew "ripgrep"
-# Rust toolchain installer
 brew "rustup"
-# SOcket CAT: netcat on steroids
 brew "socat"
-# Cross-shell prompt for astronauts
-brew "starship"
-# LSP for TailwindCSS
-brew "tailwindcss-language-server"
-# Tool Command Language
 brew "tcl-tk"
-# OCR (Optical Character Recognition) engine
 brew "tesseract"
-# Display directories as trees (with optional color/HTML output)
 brew "tree"
-# Validating, recursive, caching DNS resolver
 brew "unbound"
-# Vi 'workalike' with many additional features
-brew "vim"
-# Language servers for HTML, CSS, JavaScript, and JSON extracted from vscode
-brew "vscode-langservers-extracted"
-# Executes a program periodically, showing output fullscreen
 brew "watch"
-# Internet file retriever
 brew "wget"
-# The AI coding agent built for the terminal.
-brew "anomalyco/tap/opencode", trusted: true
-# A network cloud, built on open source.
 brew "datum-cloud/tap/datumctl", trusted: true
-# Microsoft Azure CLI 2.0
-cask "azure-cli"
-# Compact TeX distribution as alternative to the full TeX Live / MacTeX
 cask "basictex"
-# Anthropic's official Claude AI desktop app
-cask "claude"
-# Terminal-based AI coding assistant
-cask "claude-code"
-# OpenAI's coding agent that runs in your terminal
-cask "codex"
-# Voice and text chat software
 cask "discord", args: { appdir: "/Applications" }
-# Collaborative team software
 cask "figma"
-# Web browser
 cask "firefox", args: { appdir: "/Applications" }
 cask "font-monaspace"
-# Set of tools to manage resources and applications hosted on Google Cloud
-cask "gcloud-cli"
-# Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
-# Web browser
 cask "google-chrome", args: { appdir: "/Applications" }
-# File system integration
 cask "macfuse", args: { appdir: "/Applications" }
-# Team communication and collaboration software
 cask "slack", args: { appdir: "/Applications" }
-# Music streaming service
 cask "spotify", args: { appdir: "/Applications" }
-# Mesh VPN based on WireGuard
 cask "tailscale-app"
-# Open-source code editor
 cask "visual-studio-code"
-# Video communication and virtual meeting platform
 cask "zoom", args: { appdir: "/Applications" }
